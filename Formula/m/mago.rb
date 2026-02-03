@@ -2,8 +2,8 @@ class Mago < Formula
   desc "Toolchain for PHP to help developers write better code"
   homepage "https://github.com/carthage-software/mago"
   # github tarball has issue, https://github.com/carthage-software/mago/issues/794
-  url "https://static.crates.io/crates/mago/mago-1.3.0.crate"
-  sha256 "a7476d5f4e717a55fae112b282f827a339d1cda1d7d626e9dd1057a1a4e41d1a"
+  url "https://static.crates.io/crates/mago/mago-1.4.1.crate"
+  sha256 "0426dcce92d9741ea0ad873248ada2b130b39fe453b7e23bd2b2bf562395e144"
   license any_of: ["Apache-2.0", "MIT"]
 
   bottle do
