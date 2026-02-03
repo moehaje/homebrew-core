@@ -29,6 +29,7 @@ class Hk < Formula
   depends_on "pkl"
   depends_on "usage"
 
+  uses_from_macos "python" => :build
   uses_from_macos "zlib"
 
   def install
