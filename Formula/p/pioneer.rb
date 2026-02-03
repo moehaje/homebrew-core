@@ -1,10 +1,9 @@
 class Pioneer < Formula
   desc "Game of lonely space adventure"
   homepage "https://pioneerspacesim.net/"
-  url "https://github.com/pioneerspacesim/pioneer/archive/refs/tags/20250501.tar.gz"
-  sha256 "959902d98a79536bd44f25bd7b29e48da94aeac597228776b0f91635877f362e"
+  url "https://github.com/pioneerspacesim/pioneer/archive/refs/tags/20260203.tar.gz"
+  sha256 "861341d317fc0ca506e3a2e8ff00858983652a5656289f8fe9ad1525df1a95da"
   license "GPL-3.0-only"
-  revision 1
   head "https://github.com/pioneerspacesim/pioneer.git", branch: "master"
 
   bottle do
